@@ -6,7 +6,6 @@
 ## 配置 Keycloak
 
 在业务 Realm 中创建一个 OpenID Connect Client，并启用 **Client authentication** 和
-**Standard Flow**。当前项目的回调地址固定为：
 
 ```text
 Root URL: http://192.168.20.138:3000
