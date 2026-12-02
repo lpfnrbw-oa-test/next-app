@@ -6,7 +6,6 @@
 
 ```text
 Keycloak       管理用户、密码、登录页、单点登录和 Token 签发
-Next 应用      处理本站会话、页面保护、服务端身份读取和业务权限判定
 next-auth      实现 Next 应用与 Keycloak 之间的 OIDC 授权码登录流程
 ```
 
