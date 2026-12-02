@@ -1,0 +1,13 @@
+name: OA deployment callback test
+
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  callback-test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "OA deployment callback test"
