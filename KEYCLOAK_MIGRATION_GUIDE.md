@@ -5,7 +5,6 @@
 迁移后的职责划分：
 
 ```text
-next-auth      实现 Next 应用与 Keycloak 之间的 OIDC 授权码登录流程
 ```
 
 ## 2. 总体架构
