@@ -7,9 +7,6 @@
 ```text
 
 
-```text
-浏览器
-  │
   │ 访问业务应用、点击登录
   ▼
 Next.js 应用 ── OIDC 授权码流程 ──► Keycloak
