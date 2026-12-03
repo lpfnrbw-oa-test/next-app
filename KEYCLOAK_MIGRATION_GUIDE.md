@@ -180,7 +180,6 @@ if (!session.user.roles.includes("project:create")) {
 - [ ] 登出后不能继续访问受保护页面和接口。
 - [ ] 回调 URI、Web Origin、Post Logout URI 均使用真实域名且足够精确。
 - [ ] Client Secret、`AUTH_SECRET` 未出现在 Git、浏览器代码或日志中。
-- [ ] 用户业务记录已正确关联 `keycloak_sub`。
 - [ ] 切换公告和重登录提示已准备完成。
 
 ## 9. 常见问题
