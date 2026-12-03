@@ -10,7 +10,6 @@
 
 
    Client ID 或 Client Secret。
-2. **使用标准 OIDC 授权码模式**。服务端 Next 应用使用 Confidential Client；
    纯浏览器 SPA 使用 Public Client + PKCE，浏览器中不得保存 Client Secret。
 3. **业务身份以 Keycloak `sub` 为准**。用户名可能变更，邮箱可能不唯一或未验证。
 4. **认证与授权分开迁移**。先完成登录和用户关联；权限由有需要的应用逐步启用。
