@@ -7,11 +7,7 @@
 
 ```
 
-Keycloak 是身份提供方（Identity Provider），不是每个业务请求都要调用的
-“权限网关”。用户完成登录后，Next 应用通过本站会话读取用户信息；后续业务
-接口在服务端判断是否已登录，或检查 Token 中的角色。
 
-## 3. 迁移原则
 
 1. **每个下游应用使用独立 Client**。不要让 CRM、OA、报表等系统共用一个
    Client ID 或 Client Secret。
