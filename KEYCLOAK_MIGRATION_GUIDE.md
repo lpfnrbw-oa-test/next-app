@@ -9,7 +9,6 @@
 
 
 
-1. **每个下游应用使用独立 Client**。不要让 CRM、OA、报表等系统共用一个
    Client ID 或 Client Secret。
 2. **使用标准 OIDC 授权码模式**。服务端 Next 应用使用 Confidential Client；
    纯浏览器 SPA 使用 Public Client + PKCE，浏览器中不得保存 Client Secret。
